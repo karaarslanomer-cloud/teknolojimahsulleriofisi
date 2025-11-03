@@ -1,0 +1,1 @@
+Kullanıcı, 'sqlite3.OperationalError: unable to open database file' hatası alıyordu çünkü 'data/' klasörü yoktu. Bu klasörün oluşturulması için 'os.makedirs("data", exist_ok=True)' satırı eklendi.
